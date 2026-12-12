@@ -1,3 +1,20 @@
-The line: "const prompt = require("prompt-sync")();" must be used on terminal with node.js and the whole content of the file
+How to run the scripts:
 
-If you want to use the code on web, copy the entire code except for the following line: "const prompt = require("prompt-sync")();"
+1 - Terminal (node.js)
+
+Install this dependency in the terminal of the folder:
+npm install prompt-sync
+
+Keep the following line on the script:
+const prompt = require("prompt-sync")();
+
+Run the code:
+node "filename".js 
+(without marks)
+
+2 - Browser
+
+Just paste the entire JS code without this line:
+const prompt = require("prompt-sync")();
+
+Have fun :3
